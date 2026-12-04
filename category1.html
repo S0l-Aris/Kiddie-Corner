@@ -6,16 +6,29 @@
     <title>Kiddie Corner</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<style>
+    .background-image {
+        background-image: linear-gradient(rgba(15, 22, 40, 0.65), rgba(15, 23, 42, 0.65)), url('images/Books/Background2.jpg');
+        background-size: cover;
+        background-position: center;
+        height: 100vh;
+        background-repeat: no-repeat;
+        background-attachment: fixed;
+    }
+</style>
+<body class="background-image">
     <header>
         <nav class="navbar" aria-label="Main navigation">
             <a href="index.html" class="navbar-text">Home</a>
             <a href="category1.html" class="navbar-text, active">School Supplies</a>
-            <a href="#" class="navbar-text">Clothes</a>
-            <a href="#" class="navbar-text">Toys</a>
-            <a href="#" class="navbar-text">Books</a>
+            <a href="category2.html" class="navbar-text">Clothes</a>
+            <a href="category3.html" class="navbar-text">Toys</a>
+            <a href="category4.html" class="navbar-text">Books</a>
+             <a href="category5.html" class="navbar-text">Contact Us</a>
         </nav>
     </header>
+    <h1 class="h1"> School Supplies!</h1>
+    <p class="p">Outift your kid with the best school supplies in our catalogue!</p>
     <main class="school-catalog">
         <section aria-labelledby="catalog-title">
             <div class="school-section-heading">
@@ -119,6 +132,7 @@
         <strong>Kiddie Corner</strong>
         <p>The one stop shop for all your child's needs!</p>
         <a href="index.html" class="navbar-text">Back to Home</a>
+         <a href="category5.html" class="navbar-text">Need Help? Contact Us</a>
     </footer>
 </body>
 </html>
